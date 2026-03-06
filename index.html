@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Plagiarism Detector</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<h1>AI Plagiarism Detection System</h1>
+
+<p>
+Welcome to the plagiarism detection tool. This system helps identify
+copied or duplicated content in documents using Natural Language
+Processing and similarity analysis.
+</p>
+
+<h2>Check Your Document</h2>
+
+<form action="/check" method="POST" enctype="multipart/form-data">
+
+<p>Enter Text:</p>
+
+<textarea name="text" rows="8" cols="80"
+placeholder="Paste your text here..."></textarea>
+
+<br><br>
+
+<p>OR Upload File:</p>
+
+<input type="file" name="file">
+
+<br><br>
+
+<button type="submit">Check Plagiarism</button>
+
+</form>
+
+<hr>
+
+<h2>Features</h2>
+
+<ul>
+<li>PDF / DOCX / TXT support</li>
+<li>Sentence similarity detection</li>
+<li>Plagiarized sentence identification</li>
+<li>Possible web source detection</li>
+<li>Word and sentence analysis</li>
+</ul>
+
+</body>
+</html>

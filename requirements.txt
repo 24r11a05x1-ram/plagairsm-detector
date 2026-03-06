@@ -1,0 +1,8 @@
+flask
+scikit-learn
+PyPDF2
+python-docx
+beautifulsoup4
+requests
+googlesearch-python
+reportlab
